@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Daily Schedule Calculator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+            background-color: #f4f4f4;
+        }
+        input, button {
+            padding: 10px;
+            font-size: 16px;
+        }
+        .result {
+            margin-top: 20px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>⏰ Schedule Planner</h1>
+    <p>Enter arrival time (example: 7:30pm or 6am)</p>
+    
+    <input type="text" id="timeInput" placeholder="Enter time">
+    <button onclick="calculate()">Calculate</button>
+
+    <div class="result" id="output"></div>
+
+<script>
+function toMinutes(t){
+    let h = 0, m = 0;
+    let i = 0;
+
+    t = t.toLowerCase();
+
+    while(i < t.length && !isNaN(t[i]) && t[i] !== " "){
+        if(t[i] === ":") break;
+        h = h * 10 + (t[i++] - '0');
+    }
+
+    if(t[i] === ":"){
+        i++;
+        while(i < t.length && !isNaN(t[i]) && t[i] !== " "){
+            m = m * 10 + (t[i++] - '0');
+        }
+    }
+
+    let period = t.substring(i);
+
+    if(period === "pm" && h !== 12) h += 12;
+    if(period === "am" && h === 12) h = 0;
+
+    return h * 60 + m;
+}
+
+function toTime(mins){
+    mins = ((mins % (24*60)) + (24*60)) % (24*60);
+
+    let h = Math.floor(mins / 60);
+    let m = mins % 60;
+
+    let p = (h >= 12) ? "pm" : "am";
+    h = h % 12;
+    if(h === 0) h = 12;
+
+    let s = h.toString();
+    if(m > 0){
+        if(m < 10) s += ":0" + m;
+        else s += ":" + m;
+    }
+    return s + p;
+}
+
+function calculate(){
+    let input = document.getElementById("timeInput").value;
+    let arrive = toMinutes(input);
+
+    let run = arrive - 90;
+    let shower = arrive - 180;
+    let alarm = arrive - 300;
+    let sleepEnd = alarm - 480;
+    let sleepStart = alarm - 600;
+
+    let result = 
+        "[" + toTime(sleepStart) + "-" + toTime(sleepEnd) + " 😴 (8-10 hrs)]<br>" +
+        "(" + toTime(alarm) + " ⏰)" +
+        "(" + toTime(shower) + " 🚿)<br>" +
+        "(" + toTime(run) + " 🏃💨)" +
+        "(" + toTime(arrive) + " 🎉)";
+
+    document.getElementById("output").innerHTML = result;
+}
+</script>
+
+</body>
+</html>
