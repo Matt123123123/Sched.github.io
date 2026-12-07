@@ -1,0 +1,476 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>LFCA222N024 Schedule</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+<style>
+/* Layout: filter rail on the left, Monday–Sunday week grid on the right.
+   Color = subject (hue chosen from the course family). Fill vs outline = face-to-face vs online. */
+:root{
+  --bg:#f4f6f8; --surface:#ffffff; --fg:#1d232b; --muted:#59626e; --line:#dfe3e8; --today:#f1f4f8;
+  --ink:#1d232b; --ink-fg:#ffffff; --now:#d93025;
+  --scrim:rgba(15,20,26,.5); --shadow:0 12px 40px rgba(15,20,26,.22);
+  --s1:#3949ab; --s1fg:#ffffff;
+  --s2:#be185d; --s2fg:#ffffff;
+  --s3:#b45309; --s3fg:#ffffff;
+  --s4:#0369a1; --s4fg:#ffffff;
+  --s5:#2e7d32; --s5fg:#ffffff;
+  --font:'Roboto',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#101317; --surface:#171b20; --fg:#e8eaed; --muted:#9ba4af; --line:#2a3038; --today:#1c2128;
+    --ink:#e8eaed; --ink-fg:#101317; --now:#f28b82;
+    --scrim:rgba(0,0,0,.6); --shadow:0 12px 40px rgba(0,0,0,.55);
+    --s1:#aab4f0; --s1fg:#141a4d;
+    --s2:#f5a3c7; --s2fg:#4d0a28;
+    --s3:#f2c46d; --s3fg:#4a2f03;
+    --s4:#8ccbf0; --s4fg:#06304a;
+    --s5:#a5d6a7; --s5fg:#0f3d12;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#101317; --surface:#171b20; --fg:#e8eaed; --muted:#9ba4af; --line:#2a3038; --today:#1c2128;
+  --ink:#e8eaed; --ink-fg:#101317; --now:#f28b82;
+  --scrim:rgba(0,0,0,.6); --shadow:0 12px 40px rgba(0,0,0,.55);
+  --s1:#aab4f0; --s1fg:#141a4d;
+  --s2:#f5a3c7; --s2fg:#4d0a28;
+  --s3:#f2c46d; --s3fg:#4a2f03;
+  --s4:#8ccbf0; --s4fg:#06304a;
+  --s5:#a5d6a7; --s5fg:#0f3d12;
+  color-scheme:dark;
+}
+.c1{--c:var(--s1);--cfg:var(--s1fg)}
+.c2{--c:var(--s2);--cfg:var(--s2fg)}
+.c3{--c:var(--s3);--cfg:var(--s3fg)}
+.c4{--c:var(--s4);--cfg:var(--s4fg)}
+.c5{--c:var(--s5);--cfg:var(--s5fg)}
+
+*,*::before,*::after{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--fg);
+  font-family:var(--font); font-size:14px; line-height:1.4;
+  padding-block:20px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+
+.ic{width:13px;height:13px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---------- layout ---------- */
+.layout{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;max-width:1280px;margin:0 auto}
+.cal{order:-1;min-width:0}
+.rail{min-width:0;display:flex;flex-direction:column;gap:22px}
+@media (min-width:960px){
+  .layout{grid-template-columns:248px minmax(0,1fr)}
+  .cal{order:0}
+}
+
+/* ---------- rail (no boxes) ---------- */
+.rail h3{margin:0 0 10px;font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.list{display:flex;flex-direction:column;gap:10px}
+.row{display:flex;gap:10px;align-items:flex-start;cursor:pointer;min-width:0}
+.row.fmt{align-items:center}
+.chk{
+  -webkit-appearance:none;appearance:none;flex:none;width:18px;height:18px;margin:1px 0 0;
+  border:2px solid var(--c);border-radius:4px;background:transparent;display:grid;place-content:center;cursor:pointer
+}
+.chk:checked{background:var(--c)}
+.chk:checked::after{content:"";width:9px;height:5px;margin-top:-2px;border-left:2px solid var(--cfg);border-bottom:2px solid var(--cfg);transform:rotate(-45deg)}
+.fmt .chk{margin:0}
+.stext{display:flex;flex-direction:column;min-width:0}
+.scode{font-weight:500;font-size:13px;letter-spacing:.02em}
+.stitle{font-size:13px;overflow-wrap:anywhere}
+.smeta{font-size:12px;color:var(--muted)}
+.ftext{display:flex;align-items:center;gap:6px;flex:1;min-width:0;font-size:13px}
+.fcount{margin-left:auto;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.totals{margin:12px 0 0;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.note{margin:0;font-size:12px;line-height:1.5;color:var(--muted)}
+
+.mini{display:none}
+@media (min-width:960px){.mini{display:block}}
+.mini-title{font-size:13px;font-weight:500;margin-bottom:8px}
+.mini-grid{display:grid;grid-template-columns:repeat(7,1fr);row-gap:2px;text-align:center}
+.mh{font-size:11px;color:var(--muted);padding-bottom:4px}
+.mc{display:grid;place-items:center;height:30px}
+.mc.inweek{background:var(--today)}
+.mc.inweek.first{border-radius:15px 0 0 15px}
+.mc.inweek.last{border-radius:0 15px 15px 0}
+.md{width:28px;height:28px;border:0;border-radius:50%;background:transparent;font-size:12px;cursor:pointer;font-variant-numeric:tabular-nums}
+.md:hover{background:var(--line)}
+.md.today{background:var(--ink);color:var(--ink-fg);font-weight:500}
+
+/* ---------- top bar ---------- */
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;margin-bottom:14px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.tile{width:44px;height:44px;flex:none;border-radius:8px;border:1px solid var(--line);background:var(--surface);overflow:hidden;display:flex;flex-direction:column;text-align:center}
+.tile .tm{background:var(--ink);color:var(--ink-fg);font-size:9px;font-weight:700;letter-spacing:.08em;line-height:13px;text-transform:uppercase}
+.tile .td{flex:1;display:grid;place-items:center;font-size:18px;font-weight:500;line-height:1;font-variant-numeric:tabular-nums}
+.brand h1{margin:0;font-size:20px;font-weight:500;line-height:1.2}
+.sub{margin:2px 0 0;font-size:13px;color:var(--muted)}
+.nav{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.pill{height:36px;padding:0 16px;border-radius:18px;border:1px solid var(--line);background:var(--surface);cursor:pointer;font-weight:500;font-size:13px}
+.pill:hover,.round:hover{background:var(--today)}
+.round{width:36px;height:36px;border-radius:50%;border:0;background:transparent;display:grid;place-items:center;cursor:pointer}
+.round .ic{width:20px;height:20px}
+.range{margin:0 0 0 6px;font-size:20px;font-weight:400;font-variant-numeric:tabular-nums}
+
+/* ---------- week grid ---------- */
+.scroller{border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow-x:auto;overflow-y:hidden}
+.grid{position:relative;display:grid;grid-template-columns:56px repeat(7,minmax(112px,1fr));min-width:840px;--hours:7}
+.corner,.gutter{position:sticky;left:0;z-index:4;background:var(--surface)}
+.corner{border-bottom:1px solid var(--line)}
+.dh{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 0 6px;border-bottom:1px solid var(--line);border-left:1px solid var(--line);background:var(--surface)}
+.wd{font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.dn{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-size:20px;line-height:1;font-variant-numeric:tabular-nums}
+.dh.today .wd{color:var(--fg)}
+.dh.today .dn{background:var(--ink);color:var(--ink-fg);font-weight:500}
+.gutter{height:calc(var(--hours)*72px)}
+.hl{position:absolute;right:8px;font-size:11px;color:var(--muted);white-space:nowrap;transform:translateY(-50%);font-variant-numeric:tabular-nums}
+.hl.first{transform:none;top:4px}
+.col{
+  position:relative;height:calc(var(--hours)*72px);border-left:1px solid var(--line);
+  background-image:linear-gradient(to bottom,transparent 71px,var(--line) 71px);background-size:100% 72px
+}
+.col.today{background-color:var(--today)}
+
+.event{
+  position:absolute;left:3px;right:3px;padding:5px 7px;border-radius:6px;border:1.5px solid var(--c);
+  background:var(--c);color:var(--cfg);text-align:left;cursor:pointer;z-index:1;overflow:hidden;
+  display:flex;flex-direction:column;gap:2px;transition:filter .12s
+}
+.event:hover{filter:brightness(.94)}
+.event.online{background:color-mix(in srgb,var(--c) 14%,var(--surface));color:var(--c)}
+.ec{font-size:11px;line-height:1.2;font-weight:500;letter-spacing:.06em;opacity:.8;white-space:nowrap}
+.et{font-size:12px;line-height:1.25;font-weight:500;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.etm{font-size:11px;line-height:1.25;white-space:nowrap}
+.er{display:flex;align-items:center;gap:4px;margin-top:auto;font-size:11px;line-height:1.25;min-width:0}
+.er span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.event.online .er span{font-weight:500}
+/* Computer lab (OPL rooms): diagonal-stripe fill + inner light frame, like a monitor bezel */
+.event.lab{
+  background:repeating-linear-gradient(135deg,var(--c) 0 8px,color-mix(in srgb,var(--c) 80%,var(--cfg)) 8px 16px);
+  box-shadow:inset 0 0 0 2px var(--surface);
+}
+.event.lab .er span{font-weight:500}
+
+/* format swatches (legend) */
+.sw{width:26px;height:16px;flex:none;border-radius:4px;border:1.5px solid var(--ink);background:var(--ink)}
+.sw.online{background:color-mix(in srgb,var(--ink) 14%,var(--surface))}
+.sw.lab{background:repeating-linear-gradient(135deg,var(--ink) 0 4px,color-mix(in srgb,var(--ink) 72%,var(--ink-fg)) 4px 8px);box-shadow:inset 0 0 0 1.5px var(--surface)}
+
+.now{position:absolute;left:0;right:0;height:2px;margin-top:-1px;background:var(--now);z-index:2;pointer-events:none}
+.now::before{content:"";position:absolute;left:-5px;top:-4px;width:10px;height:10px;border-radius:50%;background:var(--now)}
+
+/* ---------- details card ---------- */
+.scrim{position:fixed;inset:0;z-index:20;display:grid;place-items:center;background:var(--scrim);
+  padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.card{position:relative;width:min(100%,380px);max-height:100%;overflow:auto;background:var(--surface);color:var(--fg);border-radius:12px;box-shadow:var(--shadow);padding:20px}
+.card-head{display:flex;gap:12px;align-items:flex-start;padding-right:40px}
+.dot{width:14px;height:14px;border-radius:4px;background:var(--c);flex:none;margin-top:4px}
+.card h2{margin:0;font-size:18px;font-weight:500;line-height:1.3;overflow-wrap:anywhere}
+.card .code{margin:2px 0 0;font-size:13px;color:var(--muted)}
+.x{position:absolute;top:10px;right:10px;width:36px;height:36px;border:0;border-radius:50%;background:transparent;display:grid;place-items:center;cursor:pointer}
+.x:hover{background:var(--today)}
+.x .ic{width:18px;height:18px}
+.facts{display:grid;grid-template-columns:78px minmax(0,1fr);gap:10px 12px;margin:18px 0 0}
+.facts dt{font-size:12px;font-weight:500;color:var(--muted);padding-top:1px}
+.facts dd{margin:0;font-size:14px;overflow-wrap:anywhere}
+.facts .sec{display:block;font-size:12px;color:var(--muted)}
+.facts .fm{display:inline-flex;align-items:center;gap:6px}
+.card.online .dot{background:color-mix(in srgb,var(--c) 14%,var(--surface));border:1.5px solid var(--c)}
+.card.lab .dot{background:repeating-linear-gradient(135deg,var(--c) 0 4px,color-mix(in srgb,var(--c) 72%,var(--cfg)) 4px 8px)}
+
+@media (prefers-reduced-motion:reduce){.event{transition:none}}
+</style>
+
+<div class="layout">
+  <aside class="rail" aria-label="Schedule filters">
+    <section class="mini" aria-label="Month">
+      <div class="mini-title" id="miniTitle"></div>
+      <div class="mini-grid" id="miniGrid"></div>
+    </section>
+    <section aria-labelledby="hSub">
+      <h3 id="hSub">Subjects</h3>
+      <div class="list" id="subjList"></div>
+      <p class="totals" id="totals"></p>
+    </section>
+    <section aria-labelledby="hFmt">
+      <h3 id="hFmt">Format</h3>
+      <div class="list" id="fmtList"></div>
+    </section>
+    <p class="note">Every week shows the same classes. The source Date column (12/03/2026, plus 01/01/1970 placeholders) is not a clear term range, so no term dates are applied. Rooms ending in -OPL are the Computer Laboratory (striped). A session with no room listed is shown as online.</p>
+  </aside>
+
+  <main class="cal">
+    <header class="top">
+      <div class="brand">
+        <div class="tile" aria-hidden="true"><span class="tm" id="tileMonth"></span><span class="td" id="tileDay"></span></div>
+        <div>
+          <h1>Weekly Schedule</h1>
+          <p class="sub" id="subtitle"></p>
+        </div>
+      </div>
+      <div class="nav">
+        <button type="button" class="pill" id="todayBtn" aria-label="Go to this week">Today</button>
+        <button type="button" class="round" id="prevBtn" aria-label="Previous week"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <button type="button" class="round" id="nextBtn" aria-label="Next week"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        <h2 class="range" id="range" aria-live="polite"></h2>
+      </div>
+    </header>
+    <div class="scroller" id="scroller"><div class="grid" id="grid"></div></div>
+  </main>
+</div>
+
+<div class="scrim" id="scrim" hidden>
+  <div class="card" id="card" role="dialog" aria-modal="true" aria-labelledby="cardTitle">
+    <button type="button" class="x" id="closeBtn" aria-label="Close details"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="card-head">
+      <span class="dot" id="cardDot"></span>
+      <div><h2 id="cardTitle"></h2><p class="code" id="cardCode"></p></div>
+    </div>
+    <dl class="facts" id="facts"></dl>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* ===== DATA (from the schedule screenshot) ===== */
+  var SECTION_NAME='BSIT Second Year', SECTION_CODE='LFCA222N024';
+  var tm=function(h,m){return h*60+(m||0);};
+  var ORDER=['OLCC04','OLHCI1','OLLITE001','OLMS1','OLPT1'];
+  var SUBJECTS={
+    OLCC04:   {code:'OLCC04',   title:'Data Structure and Algorithms', lec:3, lab:1, units:4, c:1},
+    OLHCI1:   {code:'OLHCI1',   title:'Human Computer Interaction 1',  lec:3, lab:1, units:4, c:2},
+    OLLITE001:{code:'OLLITE001',title:'Philippine Literature',         lec:3, lab:0, units:3, c:3},
+    OLMS1:    {code:'OLMS1',    title:'Discrete Mathematics',          lec:3, lab:0, units:3, c:4, prof:'Bautista, Mae Judy Ann Sison'},
+    OLPT1:    {code:'OLPT1',    title:'Platform Technologies',         lec:3, lab:1, units:4, c:5}
+  };
+  /* day: 0 = Monday … 6 = Sunday; room '' = none listed.
+     Source order per subject: M = lab room, T = B2.35A, TH = lab room, F = B2.35A */
+  var SESSIONS=[
+    {sub:'OLCC04',day:0,start:tm(12),   end:tm(13,30),room:'B2.24A-OPL'},
+    {sub:'OLCC04',day:1,start:tm(12),   end:tm(13,30),room:'B2.35A'},
+    {sub:'OLCC04',day:3,start:tm(12),   end:tm(13,30),room:'B2.24A-OPL'},
+    {sub:'OLCC04',day:4,start:tm(12),   end:tm(13,30),room:'B2.35A'},
+    {sub:'OLHCI1',day:0,start:tm(13,30),end:tm(15),   room:'B2.24A-OPL'},
+    {sub:'OLHCI1',day:1,start:tm(13,30),end:tm(15),   room:'B2.35A'},
+    {sub:'OLHCI1',day:3,start:tm(13,30),end:tm(15),   room:'B2.24A-OPL'},
+    {sub:'OLHCI1',day:4,start:tm(13,30),end:tm(15),   room:'B2.35A'},
+    {sub:'OLLITE001',day:2,start:tm(10,30),end:tm(12),room:''},
+    {sub:'OLLITE001',day:5,start:tm(10,30),end:tm(12),room:''},
+    {sub:'OLMS1',day:2,start:tm(12),    end:tm(13,30),room:''},
+    {sub:'OLMS1',day:5,start:tm(12),    end:tm(13,30),room:''},
+    {sub:'OLPT1',day:0,start:tm(10,30), end:tm(12),   room:'B2.22A-OPL'},
+    {sub:'OLPT1',day:1,start:tm(10,30), end:tm(12),   room:'B2.35A'},
+    {sub:'OLPT1',day:3,start:tm(10,30), end:tm(12),   room:'B2.22A-OPL'},
+    {sub:'OLPT1',day:4,start:tm(10,30), end:tm(12),   room:'B2.35A'}
+  ];
+  /* ===== END DATA ===== */
+
+  var HOUR_PX=72, LABEL_W=56;
+  var DAYS=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+  var DAYNAMES=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+  var ICON_BLD='<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V4a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v17M15 9h4a1 1 0 0 1 1 1v11M3 21h18M8 7h3M8 11h3M8 15h3"/></svg>';
+  var ICON_MON='<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></svg>';
+  var ICON_LAB='<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 8.5l2.5 2L7 12.5M12 12.5h4"/></svg>';
+
+  /* kind: 'f2f' classroom, 'lab' computer laboratory (room ends in -OPL), 'online' no room listed */
+  var sessions=SESSIONS.map(function(s){return {sub:s.sub,day:s.day,start:s.start,end:s.end,room:s.room,online:!s.room,kind:!s.room?'online':(/OPL$/i.test(s.room)?'lab':'f2f')};});
+  var minStart=Math.min.apply(null,sessions.map(function(s){return s.start;}));
+  var maxEnd=Math.max.apply(null,sessions.map(function(s){return s.end;}));
+  var gStart=Math.floor((minStart-60)/60)*60;
+  var gEnd=Math.ceil((maxEnd+60)/60)*60;
+  var hours=(gEnd-gStart)/60;
+
+  var offset=0, hiddenSubs={}, hiddenFmt={}, lastTrigger=null;
+  var $=function(id){return document.getElementById(id);};
+
+  /* ----- date helpers ----- */
+  function mondayOf(d){var x=new Date(d.getFullYear(),d.getMonth(),d.getDate());x.setDate(x.getDate()-((x.getDay()+6)%7));return x;}
+  function addDays(d,n){var x=new Date(d.getFullYear(),d.getMonth(),d.getDate());x.setDate(x.getDate()+n);return x;}
+  function sameDay(a,b){return a.getFullYear()===b.getFullYear()&&a.getMonth()===b.getMonth()&&a.getDate()===b.getDate();}
+  function monthName(d){return d.toLocaleDateString('en-US',{month:'long'});}
+  function weekStart(){return addDays(mondayOf(new Date()),offset*7);}
+  function rangeTitle(ws){
+    var we=addDays(ws,6);
+    if(ws.getFullYear()!==we.getFullYear()) return monthName(ws)+' '+ws.getDate()+', '+ws.getFullYear()+' – '+monthName(we)+' '+we.getDate()+', '+we.getFullYear();
+    if(ws.getMonth()!==we.getMonth()) return monthName(ws)+' '+ws.getDate()+' – '+monthName(we)+' '+we.getDate()+', '+we.getFullYear();
+    return monthName(ws)+' '+ws.getDate()+' – '+we.getDate()+', '+we.getFullYear();
+  }
+
+  /* ----- time helpers ----- */
+  function parts(m){var h=Math.floor(m/60),mm=m%60;return {t:(h%12||12)+':'+String(mm).padStart(2,'0'),ap:h>=12?'PM':'AM'};}
+  function range(a,b){var x=parts(a),y=parts(b);return x.ap===y.ap?x.t+' – '+y.t+' '+y.ap:x.t+' '+x.ap+' – '+y.t+' '+y.ap;}
+  function dur(a,b){var d=b-a,h=Math.floor(d/60),m=d%60;return (h?h+' hr':'')+(h&&m?' ':'')+(m?m+' min':'');}
+  function hourLabel(m){var h=Math.floor(m/60);return (h%12||12)+' '+(h>=12?'PM':'AM');}
+  function visible(s){return !hiddenSubs[s.sub] && !hiddenFmt[s.kind];}
+
+  /* ----- top bar ----- */
+  function renderTop(){
+    var now=new Date();
+    $('tileMonth').textContent=now.toLocaleDateString('en-US',{month:'short'});
+    $('tileDay').textContent=now.getDate();
+    $('subtitle').textContent=(SECTION_NAME?SECTION_NAME+' · ':'')+SECTION_CODE;
+    $('range').textContent=rangeTitle(weekStart());
+  }
+
+  /* ----- rail ----- */
+  function renderRail(){
+    $('subjList').innerHTML=ORDER.map(function(id){
+      var s=SUBJECTS[id];
+      return '<label class="row c'+s.c+'"><input type="checkbox" class="chk" data-sub="'+id+'" checked>'+
+        '<span class="stext"><span class="scode">'+s.code+'</span><span class="stitle">'+s.title+'</span>'+
+        '<span class="smeta">'+s.lec+' lec · '+s.lab+' lab · '+s.units+' units</span></span></label>';
+    }).join('');
+    var units=ORDER.reduce(function(a,id){return a+SUBJECTS[id].units;},0);
+    var mins=sessions.reduce(function(a,s){return a+(s.end-s.start);},0);
+    $('totals').textContent=ORDER.length+' subjects · '+units+' credited units · '+(+(mins/60).toFixed(1))+' class hours a week';
+    var cnt={f2f:0,lab:0,online:0};
+    sessions.forEach(function(s){cnt[s.kind]++;});
+    function fmtRow(key,icon,label){
+      return '<label class="row fmt" style="--c:var(--ink);--cfg:var(--ink-fg)"><input type="checkbox" class="chk" data-fmt="'+key+'" checked>'+
+        '<span class="ftext"><span class="sw '+key+'" aria-hidden="true"></span>'+icon+label+'</span><span class="fcount">'+cnt[key]+'</span></label>';
+    }
+    $('fmtList').innerHTML=
+      fmtRow('f2f',ICON_BLD,'Face-to-face')+
+      fmtRow('lab',ICON_LAB,'Computer lab')+
+      fmtRow('online',ICON_MON,'Online');
+  }
+
+  function renderMini(){
+    var ws=weekStart(), mid=addDays(ws,3), today=new Date();
+    var y=mid.getFullYear(), m=mid.getMonth();
+    $('miniTitle').textContent=monthName(mid)+' '+y;
+    var first=new Date(y,m,1), lead=(first.getDay()+6)%7, dim=new Date(y,m+1,0).getDate();
+    var h=['M','T','W','T','F','S','S'].map(function(l){return '<div class="mh" aria-hidden="true">'+l+'</div>';}).join('');
+    for(var i=0;i<lead;i++) h+='<div></div>';
+    var thisMon=mondayOf(today);
+    for(var d=1;d<=dim;d++){
+      var date=new Date(y,m,d), dow=(date.getDay()+6)%7, inw=sameDay(mondayOf(date),ws);
+      var cls='mc'+(inw?' inweek':'')+(inw&&dow===0?' first':'')+(inw&&dow===6?' last':'');
+      var weeks=Math.round((mondayOf(date)-thisMon)/(7*864e5));
+      h+='<div class="'+cls+'"><button type="button" class="md'+(sameDay(date,today)?' today':'')+'" data-weeks="'+weeks+'" aria-label="'+date.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})+'">'+d+'</button></div>';
+    }
+    $('miniGrid').innerHTML=h;
+  }
+
+  /* ----- grid ----- */
+  function renderGrid(){
+    var ws=weekStart(), today=new Date(), html='<div class="corner"></div>';
+    for(var i=0;i<7;i++){
+      var d=addDays(ws,i), t=sameDay(d,today);
+      html+='<div class="dh'+(t?' today':'')+'"><span class="wd">'+DAYS[i]+'</span><span class="dn">'+d.getDate()+'</span></div>';
+    }
+    var labels='';
+    for(var k=0;k<hours;k++) labels+='<span class="hl'+(k===0?' first':'')+'" style="top:'+(k*HOUR_PX)+'px">'+hourLabel(gStart+k*60)+'</span>';
+    html+='<div class="gutter">'+labels+'</div>';
+    for(var di=0;di<7;di++){
+      var dd=addDays(ws,di), tt=sameDay(dd,today), ev='';
+      sessions.forEach(function(s,idx){
+        if(s.day!==di||!visible(s)) return;
+        var sub=SUBJECTS[s.sub];
+        var top=(s.start-gStart)*HOUR_PX/60+1, h=(s.end-s.start)*HOUR_PX/60-2;
+        var where=s.kind==='online'?'Online':(s.kind==='lab'?'Computer lab, room '+s.room:'Room '+s.room);
+        var icon=s.kind==='online'?ICON_MON:(s.kind==='lab'?ICON_LAB:ICON_BLD);
+        var label=s.kind==='online'?'Online':(s.kind==='lab'?s.room.replace(/-OPL$/i,'')+' · ComLab':s.room);
+        ev+='<button type="button" class="event c'+sub.c+' '+s.kind+'" style="top:'+top+'px;height:'+h+'px" data-i="'+idx+'" aria-label="'+sub.title+', '+DAYNAMES[di]+' '+range(s.start,s.end)+', '+where+'">'+
+          '<span class="ec">'+sub.code+'</span><span class="et">'+sub.title+'</span><span class="etm">'+range(s.start,s.end)+'</span>'+
+          '<span class="er">'+icon+'<span>'+label+'</span></span></button>';
+      });
+      html+='<div class="col'+(tt?' today':'')+'" data-day="'+di+'">'+ev+'</div>';
+    }
+    $('grid').style.setProperty('--hours',hours);
+    $('grid').innerHTML=html;
+    updateNow();
+  }
+
+  function updateNow(){
+    var old=document.querySelector('.now'); if(old) old.remove();
+    var col=document.querySelector('.col.today'); if(!col) return;
+    var n=new Date(), m=n.getHours()*60+n.getMinutes();
+    if(m<gStart||m>gEnd) return;
+    var el=document.createElement('div'); el.className='now'; el.style.top=((m-gStart)*HOUR_PX/60)+'px';
+    col.appendChild(el);
+  }
+
+  function scrollToToday(){
+    var sc=$('scroller'), col=document.querySelector('.col.today');
+    if(!col||sc.scrollWidth<=sc.clientWidth) return;
+    sc.scrollLeft=Math.max(0,col.offsetLeft-LABEL_W);
+  }
+
+  function renderAll(scroll){
+    renderTop(); renderMini(); renderGrid();
+    if(scroll) scrollToToday();
+  }
+
+  /* ----- details card ----- */
+  function openCard(i,trigger){
+    var s=sessions[i], sub=SUBJECTS[s.sub], date=addDays(weekStart(),s.day);
+    lastTrigger=trigger;
+    $('card').className='card c'+sub.c+' '+s.kind;
+    $('cardTitle').textContent=sub.title;
+    $('cardCode').textContent=sub.code;
+    var fmt=s.kind==='online'?'<span class="fm">'+ICON_MON+'Online</span><span class="sec">No room listed</span>':
+      (s.kind==='lab'?'<span class="fm">'+ICON_LAB+'Computer laboratory</span><span class="sec">Room '+s.room+'</span>':
+      '<span class="fm">'+ICON_BLD+'Face-to-face</span><span class="sec">Room '+s.room+'</span>');
+    var rows=[
+      ['When',date.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})+'<span class="sec">'+range(s.start,s.end)+' · '+dur(s.start,s.end)+'</span>'],
+      ['Format',fmt],
+      ['Repeats','Weekly on '+DAYNAMES[s.day]],
+      ['Section',(SECTION_NAME?SECTION_NAME+' – ':'')+SECTION_CODE],
+      ['Units',sub.units+' credited<span class="sec">'+sub.lec+' lec · '+sub.lab+' lab</span>'],
+      ['Professor',sub.prof||'Not listed']
+    ];
+    $('facts').innerHTML=rows.map(function(r){return '<dt>'+r[0]+'</dt><dd>'+r[1]+'</dd>';}).join('');
+    $('scrim').hidden=false;
+    $('closeBtn').focus();
+  }
+  function closeCard(){
+    if($('scrim').hidden) return;
+    $('scrim').hidden=true;
+    if(lastTrigger&&document.contains(lastTrigger)) lastTrigger.focus();
+  }
+
+  /* ----- events ----- */
+  $('grid').addEventListener('click',function(e){
+    var b=e.target.closest('.event'); if(b) openCard(+b.dataset.i,b);
+  });
+  $('scrim').addEventListener('click',function(e){ if(e.target===$('scrim')) closeCard(); });
+  $('closeBtn').addEventListener('click',closeCard);
+  document.addEventListener('keydown',function(e){
+    if($('scrim').hidden) return;
+    if(e.key==='Escape'){e.preventDefault();closeCard();}
+    else if(e.key==='Tab'){e.preventDefault();$('closeBtn').focus();}
+  });
+  $('prevBtn').addEventListener('click',function(){offset--;renderAll(false);});
+  $('nextBtn').addEventListener('click',function(){offset++;renderAll(false);});
+  $('todayBtn').addEventListener('click',function(){offset=0;renderAll(true);});
+  $('miniGrid').addEventListener('click',function(e){
+    var b=e.target.closest('.md'); if(!b) return;
+    offset=+b.dataset.weeks; renderAll(false);
+  });
+  document.querySelector('.rail').addEventListener('change',function(e){
+    var t=e.target;
+    if(t.dataset.sub) hiddenSubs[t.dataset.sub]=!t.checked;
+    else if(t.dataset.fmt) hiddenFmt[t.dataset.fmt]=!t.checked;
+    else return;
+    renderGrid();
+  });
+
+  var dayKey=function(){var n=new Date();return n.getFullYear()+'-'+n.getMonth()+'-'+n.getDate();};
+  var lastKey=dayKey();
+  setInterval(function(){
+    if(dayKey()!==lastKey){lastKey=dayKey();renderAll(false);}
+    else updateNow();
+  },60000);
+
+  renderRail();
+  renderAll(true);
+})();
+</script>
+
+</body></html>
