@@ -375,7 +375,7 @@ button{font:inherit;color:inherit}
         var top=(s.start-gStart)*HOUR_PX/60+1, h=(s.end-s.start)*HOUR_PX/60-2;
         var where=s.kind==='online'?'Online':(s.kind==='lab'?'Computer lab, room '+s.room:'Room '+s.room);
         var icon=s.kind==='online'?ICON_MON:(s.kind==='lab'?ICON_LAB:ICON_BLD);
-        var label=s.kind==='online'?'Online':(s.kind==='lab'?s.room.replace(/-OPL$/i,'')+' · ComLab':s.room);
+        var label=s.kind==='online'?'Online':(s.kind==='lab'?s.room.replace(/-OPL$/i,'')+' · OPL':s.room);
         ev+='<button type="button" class="event c'+sub.c+' '+s.kind+'" style="top:'+top+'px;height:'+h+'px" data-i="'+idx+'" aria-label="'+sub.title+', '+DAYNAMES[di]+' '+range(s.start,s.end)+', '+where+'">'+
           '<span class="ec">'+sub.code+'</span><span class="et">'+sub.title+'</span><span class="etm">'+range(s.start,s.end)+'</span>'+
           '<span class="er">'+icon+'<span>'+label+'</span></span></button>';
