@@ -240,33 +240,33 @@ button{font:inherit;color:inherit}
   /* ===== DATA (from the schedule screenshot) ===== */
   var SECTION_NAME='BSIT Second Year', SECTION_CODE='LFCA222N024';
   var tm=function(h,m){return h*60+(m||0);};
-  var ORDER=['OLCC04','OLHCI1','OLLITE001','OLMS1','OLPT1'];
+  var ORDER=['CC04','HCI1','LITE001','MS1','PT1'];
   var SUBJECTS={
-    OLCC04:   {code:'OLCC04',   title:'Data Structure and Algorithms', lec:3, lab:1, units:4, c:1},
-    OLHCI1:   {code:'OLHCI1',   title:'Human Computer Interaction 1',  lec:3, lab:1, units:4, c:2},
-    OLLITE001:{code:'OLLITE001',title:'Philippine Literature',         lec:3, lab:0, units:3, c:3},
-    OLMS1:    {code:'OLMS1',    title:'Discrete Mathematics',          lec:3, lab:0, units:3, c:4, prof:'Bautista, Mae Judy Ann Sison'},
-    OLPT1:    {code:'OLPT1',    title:'Platform Technologies',         lec:3, lab:1, units:4, c:5}
+    CC04:   {code:'CC04',   title:'Data Structure and Algorithms', lec:3, lab:1, units:4, c:1},
+    HCI1:   {code:'HCI1',   title:'Human Computer Interaction 1',  lec:3, lab:1, units:4, c:2},
+    LITE001:{code:'LITE001',title:'Philippine Literature',         lec:3, lab:0, units:3, c:3},
+    MS1:    {code:'MS1',    title:'Discrete Mathematics',          lec:3, lab:0, units:3, c:4, prof:'Bautista, Mae Judy Ann Sison'},
+    PT1:    {code:'PT1',    title:'Platform Technologies',         lec:3, lab:1, units:4, c:5}
   };
   /* day: 0 = Monday … 6 = Sunday; room '' = none listed.
      Source order per subject: M = lab room, T = B2.35A, TH = lab room, F = B2.35A */
   var SESSIONS=[
-    {sub:'OLCC04',day:0,start:tm(12),   end:tm(13,30),room:'B2.24A-OPL'},
-    {sub:'OLCC04',day:1,start:tm(12),   end:tm(13,30),room:'B2.35A'},
-    {sub:'OLCC04',day:3,start:tm(12),   end:tm(13,30),room:'B2.24A-OPL'},
-    {sub:'OLCC04',day:4,start:tm(12),   end:tm(13,30),room:'B2.35A'},
-    {sub:'OLHCI1',day:0,start:tm(13,30),end:tm(15),   room:'B2.24A-OPL'},
-    {sub:'OLHCI1',day:1,start:tm(13,30),end:tm(15),   room:'B2.35A'},
-    {sub:'OLHCI1',day:3,start:tm(13,30),end:tm(15),   room:'B2.24A-OPL'},
-    {sub:'OLHCI1',day:4,start:tm(13,30),end:tm(15),   room:'B2.35A'},
-    {sub:'OLLITE001',day:2,start:tm(10,30),end:tm(12),room:''},
-    {sub:'OLLITE001',day:5,start:tm(10,30),end:tm(12),room:''},
-    {sub:'OLMS1',day:2,start:tm(12),    end:tm(13,30),room:''},
-    {sub:'OLMS1',day:5,start:tm(12),    end:tm(13,30),room:''},
-    {sub:'OLPT1',day:0,start:tm(10,30), end:tm(12),   room:'B2.22A-OPL'},
-    {sub:'OLPT1',day:1,start:tm(10,30), end:tm(12),   room:'B2.35A'},
-    {sub:'OLPT1',day:3,start:tm(10,30), end:tm(12),   room:'B2.22A-OPL'},
-    {sub:'OLPT1',day:4,start:tm(10,30), end:tm(12),   room:'B2.35A'}
+    {sub:'CC04',day:0,start:tm(12),   end:tm(13,30),room:'B2.24A-OPL'},
+    {sub:'CC04',day:1,start:tm(12),   end:tm(13,30),room:'B2.35A'},
+    {sub:'CC04',day:3,start:tm(12),   end:tm(13,30),room:'B2.24A-OPL'},
+    {sub:'CC04',day:4,start:tm(12),   end:tm(13,30),room:'B2.35A'},
+    {sub:'HCI1',day:0,start:tm(13,30),end:tm(15),   room:'B2.24A-OPL'},
+    {sub:'HCI1',day:1,start:tm(13,30),end:tm(15),   room:'B2.35A'},
+    {sub:'HCI1',day:3,start:tm(13,30),end:tm(15),   room:'B2.24A-OPL'},
+    {sub:'HCI1',day:4,start:tm(13,30),end:tm(15),   room:'B2.35A'},
+    {sub:'LITE001',day:2,start:tm(10,30),end:tm(12),room:''},
+    {sub:'LITE001',day:5,start:tm(10,30),end:tm(12),room:''},
+    {sub:'MS1',day:2,start:tm(12),    end:tm(13,30),room:''},
+    {sub:'MS1',day:5,start:tm(12),    end:tm(13,30),room:''},
+    {sub:'PT1',day:0,start:tm(10,30), end:tm(12),   room:'B2.22A-OPL'},
+    {sub:'PT1',day:1,start:tm(10,30), end:tm(12),   room:'B2.35A'},
+    {sub:'PT1',day:3,start:tm(10,30), end:tm(12),   room:'B2.22A-OPL'},
+    {sub:'PT1',day:4,start:tm(10,30), end:tm(12),   room:'B2.35A'}
   ];
   /* ===== END DATA ===== */
 
